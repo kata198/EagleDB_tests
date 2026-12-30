@@ -369,7 +369,7 @@ def main() -> int:
 # Test databases are too large for github, so we ship them gzipped and ensure they are extracted, here.
 def ensure_databases_unzipped():
     if not os.path.exists('test_databases/loaded_webstore.db'):
-        subprocess.Popen("cd test_databases; gunzip *.gz", shell=True).wait()
+        subprocess.Popen("cd test_databases; gunzip -k *.gz", shell=True).wait()
 
 if __name__ == "__main__":
     os.chdir(Path(__file__).resolve().parent)
