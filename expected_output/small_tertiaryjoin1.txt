@@ -1,0 +1,3 @@
+1|Alice|10|open|100|placed|5500
+1|Alice|10|open|101|placed|3500
+3|Carol|30|open|300|placed|10500

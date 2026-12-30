@@ -1,0 +1,30 @@
+24|All-Season Floor Mats|49.990000|Automotive|Car parts, accessories, and maintenance items
+23|Synthetic Motor Oil 5W-30|32.990000|Automotive|Car parts, accessories, and maintenance items
+5|Advanced SQL Techniques|39.990000|Books|Printed books, ebooks, and reference materials
+29|Classic Literature Collection|75.000000|Books|Printed books, ebooks, and reference materials
+6|Mystery Thriller Novel|15.000000|Books|Printed books, ebooks, and reference materials
+4|Python Programming Guide 2nd Ed|49.950000|Books|Printed books, ebooks, and reference materials
+30|Casual Sneakers|64.990000|Clothing|Apparel, shoes, and fashion accessories
+7|Cotton Crew-Neck T-Shirt|19.990000|Clothing|Apparel, shoes, and fashion accessories
+8|Slim-Fit Denim Jeans|59.990000|Clothing|Apparel, shoes, and fashion accessories
+9|Winter Wool Jacket|129.500000|Clothing|Apparel, shoes, and fashion accessories
+3|4K Smart TV 55-inch|599.000000|Electronics|Gadgets, devices, and consumer electronics
+1|Laptop Pro 16-inch|1299.990000|Electronics|Gadgets, devices, and consumer electronics
+28|Noise-Cancelling Headphones|149.990000|Electronics|Gadgets, devices, and consumer electronics
+2|Wireless Ergonomic Mouse|29.990000|Electronics|Gadgets, devices, and consumer electronics
+20|Dark Chocolate Bar 85%|3.500000|Food|Groceries, snacks, and beverages
+19|Organic Granny Smith Apples 2lb|5.990000|Food|Groceries, snacks, and beverages
+21|Multivitamin Supplement|18.990000|Health|Health, wellness, and personal care products
+22|Wireless Blood Pressure Monitor|45.000000|Health|Health, wellness, and personal care products
+10|Heavy-Duty Garden Hose 50ft|24.500000|Home & Garden|Household goods, furniture, and outdoor living
+12|LED Solar Pathway Lights|34.990000|Home & Garden|Household goods, furniture, and outdoor living
+11|Patio Lounge Chair|89.000000|Home & Garden|Household goods, furniture, and outdoor living
+25|Ergonomic Office Chair|199.000000|Office|Office supplies, furniture, and business tools
+27|Laser Printer Ink Cartridges|54.500000|Office|Office supplies, furniture, and business tools
+26|Wireless Keyboard and Mouse Combo|39.990000|Office|Office supplies, furniture, and business tools
+17|Lightweight Running Shoes|79.990000|Sports|Sports equipment, apparel, and outdoor gear
+16|Official Size Basketball|25.000000|Sports|Sports equipment, apparel, and outdoor gear
+18|Yoga Mat Non-Slip|22.000000|Sports|Sports equipment, apparel, and outdoor gear
+13|Action Figure Collectible|14.990000|Toys|Toys, games, and children's entertainment
+15|Building Block Set 500pcs|27.500000|Toys|Toys, games, and children's entertainment
+14|Strategy Board Game|34.990000|Toys|Toys, games, and children's entertainment

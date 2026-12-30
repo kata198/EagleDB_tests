@@ -1,0 +1,100 @@
+71|Soft Red Docking Station 9|2865|1
+76|Rugged Gray USB-C Hub 14|3063|1
+96|Classic Black USB Microphone 13|3803|1
+101|Studio Yellow Portable SSD 11|4001|1
+121|Harbor Sand Docking Station 10|4741|1
+126|Compact Olive Charging Brick 8|4939|1
+146|Portable White USB Microphone 14|5679|1
+151|Pro Red Laptop Sleeve 12|5877|1
+171|Field Navy Docking Station 11|6617|1
+176|Summit Black USB-C Hub 9|6815|1
+196|Iron Gray USB Microphone 8|7555|1
+201|Quiet Sand Portable SSD 13|7753|1
+50|Summit White Driver Bit Set 9|2075|2
+53|Soft Yellow Impact Driver 12|2199|2
+75|Quiet Navy Utility Knife 13|3013|2
+78|Classic Olive Circular Saw 9|3137|2
+100|Workshop Gray Driver Bit Set 10|3951|2
+103|Harbor Red Oscillating Tool 13|4075|2
+125|Soft Yellow Utility Knife 14|4889|2
+128|Portable Black Shop Vacuum 10|5013|2
+150|Classic Olive Driver Bit Set 11|5827|2
+175|Harbor Red Utility Knife 8|6765|2
+178|Iron White Impact Driver 11|6889|2
+200|Portable Black Driver Bit Set 12|7703|2
+203|Slim Navy Circular Saw 8|7827|2
+49|Harbor Sand Dry Bag 8|2038|3
+55|Heavy-Duty Red Two-Person Tent 14|2273|3
+74|Portable White Camp Stool 12|2976|3
+80|Everyday Black Pocket Knife 11|3211|3
+99|Field Navy Trail Gaiters 9|3914|3
+105|Maple Sand Trail Backpack 8|4149|3
+130|Rugged White Camping Lantern 12|5087|3
+149|Slim Yellow Camp Stool 10|5790|3
+174|Trail Olive Trail Gaiters 14|6728|3
+180|Compact Gray Two-Person Tent 13|6963|3
+199|Heavy-Duty Red Dry Bag 11|7666|3
+205|Pro Yellow Pocket Knife 10|7901|3
+48|Trail Black Mug Set 14|2001|4
+56|Portable Black Cutting Board 8|2310|4
+57|Quiet Sand Saucepan 9|2347|4
+73|Heavy-Duty Sand French Press 11|2939|4
+81|Field Sand Chef Knife 12|3248|4
+82|Workshop White Dutch Oven 13|3285|4
+98|Everyday White Kettle 8|3877|4
+106|Iron White Cast Iron Skillet 9|4186|4
+107|Soft Navy Glass Storage Set 10|4223|4
+123|Maple Navy Mug Set 12|4815|4
+131|Slim Navy Digital Scale 13|5124|4
+132|Classic Gray Whisk 14|5161|4
+148|Rugged Gray French Press 9|5753|4
+156|Trail Gray Mixing Bowl Set 10|6062|4
+157|Harbor Yellow Sheet Pan 11|6099|4
+173|Studio Yellow Kettle 13|6691|4
+181|Heavy-Duty Yellow Cutting Board 14|7000|4
+182|Portable Olive Saucepan 8|7037|4
+198|Compact Olive Mug Set 10|7629|4
+206|Everyday Olive Chef Knife 11|7938|4
+58|Rugged White Fleece Pullover 10|2384|5
+59|Slim Navy Insulated Vest 11|2421|5
+83|Studio Navy Canvas Cap 14|3322|5
+84|Trail Gray Chino Pants 8|3359|5
+108|Compact Gray Wool Socks 11|4260|5
+109|Heavy-Duty Yellow Insulated Vest 12|4297|5
+133|Pro Yellow Work Belt 8|5198|5
+134|Everyday Olive Chino Pants 9|5235|5
+158|Summit Olive Crewneck Tee 12|6136|5
+159|Maple Red Insulated Vest 13|6173|5
+183|Quiet Red Fleece Pullover 9|7074|5
+60|Classic Gray Repair Manual 12|2458|6
+61|Pro Yellow Science Paperback 13|2495|6
+86|Summit Olive History Trade Paperback 10|3433|6
+110|Portable Olive Hardcover Novel 13|4334|6
+111|Quiet Red Kids Picture Book 14|4371|6
+135|Field Red Field Guide 10|5272|6
+160|Iron Black Cookbook 14|6210|6
+185|Slim Sand Repair Manual 11|7148|6
+63|Field Red Coat Hook Rail 8|2569|7
+72|Compact Black Desk Lamp 10|2902|7
+87|Maple Red Area Rug 11|3470|7
+88|Iron Black Floor Lamp 12|3507|7
+97|Pro Sand Smart Bulb 4-Pack 14|3840|7
+112|Rugged Black Wall Clock 8|4408|7
+113|Slim Sand Coat Hook Rail 9|4445|7
+122|Summit White Puck Light Set 11|4778|7
+137|Studio Sand Storage Bin 12|5346|7
+147|Quiet Navy Desk Lamp 8|5716|7
+162|Compact White Picture Frame 9|6284|7
+163|Heavy-Duty Navy Coat Hook Rail 10|6321|7
+172|Workshop Gray Smart Bulb 4-Pack 12|6654|7
+188|Everyday Gray Floor Lamp 14|7259|7
+197|Soft Yellow Puck Light Set 9|7592|7
+64|Workshop Black Chew Toy 9|2606|8
+65|Studio Sand Cat Tree 10|2643|8
+89|Soft Sand Grooming Brush 13|3544|8
+90|Compact White Pet Bed 14|3581|8
+114|Classic White Treat Pouch 10|4482|8
+139|Harbor Navy Dog Leash 14|5420|8
+140|Summit Gray Pet Bed 8|5457|8
+164|Portable Gray Ceramic Bowl 11|6358|8
+165|Quiet Yellow Cat Tree 12|6395|8

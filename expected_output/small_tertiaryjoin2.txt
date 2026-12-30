@@ -1,0 +1,8 @@
+1|Alice|10|open|100|placed
+1|Alice|10|open|101|placed
+2|Bob|||200|placed
+2|Bob|||201|shipped
+3|Carol|30|open|300|placed
+5|Eve|||500|placed
+5|Eve|||501|shipped
+5|Eve|||502|placed

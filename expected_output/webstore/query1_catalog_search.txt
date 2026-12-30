@@ -1,0 +1,50 @@
+3|SKU-00003|Quiet Navy Shop Vacuum 11|1|2|323|34
+425|SKU-00425|Studio Sand Utility Knife 13|26|2|349|356
+850|SKU-00850|Rugged White Driver Bit Set 11|26|2|599|231
+153|SKU-00153|Field Sand Cordless Drill 14|1|2|749|244
+578|SKU-00578|Portable White Circular Saw 12|1|2|999|119
+25|SKU-00025|Pro Sand Utility Knife 12|26|2|1137|276
+28|SKU-00028|Workshop Gray Cordless Drill 8|1|2|1261|309
+50|SKU-00050|Summit White Driver Bit Set 9|26|2|2075|71
+53|SKU-00053|Soft Yellow Impact Driver 12|1|2|2199|104
+75|SKU-00075|Quiet Navy Utility Knife 13|26|2|3013|346
+78|SKU-00078|Classic Olive Circular Saw 9|1|2|3137|379
+100|SKU-00100|Workshop Gray Driver Bit Set 10|26|2|3951|141
+103|SKU-00103|Harbor Red Oscillating Tool 13|1|2|4075|174
+125|SKU-00125|Soft Yellow Utility Knife 14|26|2|4889|416
+128|SKU-00128|Portable Black Shop Vacuum 10|1|2|5013|449
+150|SKU-00150|Classic Olive Driver Bit Set 11|26|2|5827|211
+175|SKU-00175|Harbor Red Utility Knife 8|26|2|6765|6
+178|SKU-00178|Iron White Impact Driver 11|1|2|6889|39
+200|SKU-00200|Portable Black Driver Bit Set 12|26|2|7703|281
+203|SKU-00203|Slim Navy Circular Saw 8|1|2|7827|314
+225|SKU-00225|Field Sand Utility Knife 9|26|2|8641|76
+228|SKU-00228|Trail Gray Oscillating Tool 12|1|2|8765|109
+250|SKU-00250|Iron White Driver Bit Set 13|26|2|9579|351
+275|SKU-00275|Slim Navy Utility Knife 10|26|2|10517|146
+278|SKU-00278|Everyday Olive Cordless Drill 13|1|2|10641|179
+300|SKU-00300|Trail Gray Driver Bit Set 14|26|2|11455|421
+303|SKU-00303|Maple Red Impact Driver 10|1|2|11579|454
+325|SKU-00325|Heavy-Duty Yellow Utility Knife 11|26|2|12393|216
+328|SKU-00328|Rugged Black Circular Saw 14|1|2|12517|249
+350|SKU-00350|Everyday Olive Driver Bit Set 8|26|2|13331|11
+353|SKU-00353|Studio Sand Oscillating Tool 11|1|2|13455|44
+375|SKU-00375|Maple Red Utility Knife 12|26|2|14269|286
+378|SKU-00378|Compact White Shop Vacuum 8|1|2|14393|319
+400|SKU-00400|Rugged Black Driver Bit Set 9|26|2|15207|81
+428|SKU-00428|Summit Gray Impact Driver 9|1|2|16269|389
+450|SKU-00450|Compact White Driver Bit Set 10|26|2|17083|151
+453|SKU-00453|Quiet Yellow Circular Saw 13|1|2|17207|184
+475|SKU-00475|Pro Navy Utility Knife 14|26|2|18021|426
+478|SKU-00478|Workshop Olive Oscillating Tool 10|1|2|18145|459
+500|SKU-00500|Summit Gray Driver Bit Set 11|26|2|18959|221
+503|SKU-00503|Soft Red Shop Vacuum 14|1|2|19083|254
+525|SKU-00525|Quiet Yellow Utility Knife 8|26|2|19897|16
+528|SKU-00528|Classic Black Cordless Drill 11|1|2|20021|49
+550|SKU-00550|Workshop Olive Driver Bit Set 12|26|2|20835|291
+553|SKU-00553|Harbor Sand Impact Driver 8|1|2|20959|324
+600|SKU-00600|Classic Black Driver Bit Set 13|26|2|22711|361
+603|SKU-00603|Field Navy Oscillating Tool 9|1|2|22835|394
+625|SKU-00625|Harbor Sand Utility Knife 10|26|2|23649|156
+628|SKU-00628|Iron Gray Shop Vacuum 13|1|2|23773|189
+650|SKU-00650|Portable White Driver Bit Set 14|26|2|24587|431

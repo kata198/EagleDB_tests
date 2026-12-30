@@ -1,0 +1,3 @@
+abandoned|15
+converted|15
+open|70

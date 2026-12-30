@@ -1,0 +1,39 @@
+204|Classic Gray Torpedo Level 9|299|325
+654|Classic Olive Torpedo Level 11|24748|475
+504|Compact Black Torpedo Level 8|19120|265
+54|Compact Olive Torpedo Level 13|2236|115
+954|Compact White Torpedo Level 10|36004|415
+404|Everyday Gray Combination Wrench Set 13|15368|125
+854|Everyday Olive Combination Wrench Set 8|32252|275
+729|Field Sand Torpedo Level 9|27562|340
+679|Harbor Red Pry Bar 8|25686|270
+229|Harbor Yellow Pry Bar 13|8802|120
+379|Heavy-Duty Navy Pry Bar 9|14430|330
+829|Heavy-Duty Yellow Pry Bar 11|31314|480
+304|Iron Black Pry Bar 11|11616|465
+754|Iron White Pry Bar 13|28500|135
+879|Maple Red Torpedo Level 12|33190|70
+429|Maple Yellow Torpedo Level 10|16306|400
+704|Portable Black Combination Wrench Set 12|26624|65
+254|Portable Olive Combination Wrench Set 10|9740|395
+979|Pro Navy Pry Bar 14|36942|210
+79|Pro Red Pry Bar 10|3174|390
+529|Pro Sand Pry Bar 12|20058|0
+579|Quiet Navy Torpedo Level 13|21934|130
+129|Quiet Sand Torpedo Level 11|5050|460
+904|Rugged Black Pry Bar 9|34128|345
+4|Rugged Gray Pry Bar 12|360|45
+454|Rugged Olive Pry Bar 14|17244|195
+779|Slim Navy Combination Wrench Set 10|29438|410
+329|Slim Sand Combination Wrench Set 8|12554|260
+179|Soft Navy Combination Wrench Set 12|6926|50
+629|Soft Yellow Combination Wrench Set 14|549|200
+479|Studio Red Combination Wrench Set 11|18182|470
+929|Studio Sand Combination Wrench Set 13|35066|140
+29|Studio Yellow Combination Wrench Set 9|1298|320
+104|Summit Black Combination Wrench Set 14|4112|185
+554|Summit White Combination Wrench Set 9|20996|335
+804|Trail Gray Torpedo Level 14|30376|205
+354|Trail White Torpedo Level 12|13492|55
+604|Workshop Gray Pry Bar 10|22872|405
+154|Workshop White Pry Bar 8|5988|255

@@ -1,0 +1,13 @@
+SELECT name, age, birthday FROM Users WHERE name<>'Tim' AND age <= 2000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name='Tim' AND age <= 9000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name='Tim' AND age <= 5000 ORDER BY age, birthday, name;
+SELECT name, birthday FROM Users WHERE age <= 15000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name='Jim' AND age > 3000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name<>'Jim' AND age > 5000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name='Tim' AND age <= 2000 ORDER BY age, birthday, name;
+SELECT name FROM Users WHERE age > 4000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name<>'Tim' AND age >= 60000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name<>'John' AND age > 11000 ORDER BY age, birthday, name;
+SELECT birthday FROM Users WHERE age < 100 OR name='Tim' ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name='Tim' AND age <= 9000 ORDER BY age, birthday, name;
+SELECT name, age, birthday FROM Users WHERE name='Tim' AND age <= 5000 ORDER BY age, birthday, name;
