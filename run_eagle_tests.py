@@ -82,6 +82,7 @@ TEST_ITEMS: Dict[str, List[List[str]]] = {
         ["randusers1_14000.db", "single_tablename_alias.sql", "randusers_single_tablename_alias.txt"],
         ["randusers1_14000.db", "where_on_field_alias_single_table.sql", "where_on_field_alias_single_table.txt"],
         ["randusers1_14000.db", "users_offset_and_limit.sql", "randusers_offset_and_limit.txt"],
+        ["normalized_users.db", "field_name_collisions.sql", "normusers_field_name_collisions.txt"],
     ],
 
     "insert" : [
